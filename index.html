@@ -1,19 +1,31 @@
+
 <!DOCTYPE html>
 <html>
 <head>
-    <title>JavaScript DOM Project</title>
+    <title>DOM Manipulation</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1 id="heading">Welcome to JavaScript DOM</h1>
+    <div class="container">
 
-    <p id="message">Hello! This is my first DOM project.</p>
+        <h1 id="heading">Welcome to My Beautiful Website!</h1>
 
-    <button onclick="changeText()">Change Text</button>
-    <button onclick="changeColor()">Change Color</button>
-    <button onclick="showMessage()">Show Message</button>
+        <p id="paragraph">
+            JavaScript DOM Manipulation allows us to
+            change webpage content, background colours,
+            styles and elements dynamically.
+        </p>
+
+        <button onclick="changeBackground()">Change Background</button>
+
+        <button onclick="addStyle()">Add Style</button>
+
+        <button onclick="addParagraph()">Add Paragraph</button>
+
+    </div>
 
     <script src="script.js"></script>
+
 </body>
 </html>
