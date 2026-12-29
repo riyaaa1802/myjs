@@ -1,28 +1,61 @@
-
-function changeBackground() {
-    document.body.style.backgroundColor = "#ffc0cb";
+function changeColor() {
+    document.querySelector(".info").style.color = "red";
 }
 
-function addStyle() {
-    let heading = document.getElementById("heading");
 
-    heading.style.color = "red";
-    heading.style.fontSize = "35px";
-    heading.style.textDecoration = "underline";
+function updateHeading() {
+    document.getElementById("heading").innerText =
+        "Hello! Heading Updated Successfully";
 }
 
-function addParagraph() {
-    let para = document.createElement("p");
 
-    para.textContent =
-        "Learning JavaScript is amazing! DOM manipulation helps us create interactive, beautiful and dynamic websites.";
+function addTask() {
 
-    para.style.color = "#7b2cbf";
-    para.style.fontSize = "20px";
-    para.style.fontWeight = "bold";
-    para.style.backgroundColor = "#fce7f3";
-    para.style.padding = "15px";
-    para.style.borderRadius = "10px";
+    let input = document.getElementById("taskInput");
 
-    document.querySelector(".container").appendChild(para);
+    let task = input.value.trim();
+
+    if (task === "") {
+        alert("Please enter a task!");
+        return;
+    }
+
+    let li = document.createElement("li");
+
+    li.innerText = task;
+
+    document.getElementById("taskList").appendChild(li);
+
+    input.value = "";
+}
+
+
+function selectFirst() {
+
+    let firstElement = document.querySelector(".message");
+
+    firstElement.innerText = "First Matching Element Selected!";
+
+    firstElement.style.color = "blue";
+    firstElement.style.fontWeight = "bold";
+}
+
+
+function displayStudent() {
+
+    let student = {
+        name: "Riya",
+        rollNo: 101,
+        course: "Computer Science",
+        college: "Sanjay Ghodawat University",
+        marks: 85
+    };
+
+    document.getElementById("studentDetails").innerHTML =
+        "<h3>Student Information</h3>" +
+        "<p>Name: " + student.name + "</p>" +
+        "<p>Roll Number: " + student.rollNo + "</p>" +
+        "<p>Course: " + student.course + "</p>" +
+        "<p>College: " + student.college + "</p>" +
+        "<p>Marks: " + student.marks + "</p>";
 }

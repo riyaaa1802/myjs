@@ -1,31 +1,52 @@
-
 <!DOCTYPE html>
 <html>
 <head>
-    <title>DOM Manipulation</title>
+    <title>JavaScript DOM Manipulation</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="container">
+<div class="container">
 
-        <h1 id="heading">Welcome to My Beautiful Website!</h1>
+    <h1 id="heading">Welcome to DOM Manipulation</h1>
 
-        <p id="paragraph">
-            JavaScript DOM Manipulation allows us to
-            change webpage content, background colours,
-            styles and elements dynamically.
-        </p>
+    <p class="info">
+        JavaScript DOM helps us create interactive websites.
+    </p>
 
-        <button onclick="changeBackground()">Change Background</button>
+    <button onclick="changeColor()">Change Paragraph Colour</button>
 
-        <button onclick="addStyle()">Add Style</button>
+    <button onclick="updateHeading()">Update Heading</button>
 
-        <button onclick="addParagraph()">Add Paragraph</button>
+    <hr>
 
-    </div>
+    <h2>My Tasks</h2>
 
-    <script src="script.js"></script>
+    <input type="text" id="taskInput" placeholder="Enter your task">
+    <button onclick="addTask()">Add Task</button>
+
+    <ul id="taskList"></ul>
+
+    <hr>
+
+    <h2>First Matching Element</h2>
+
+    <p class="message">This is the first paragraph.</p>
+    <p class="message">This is the second paragraph.</p>
+
+    <button onclick="selectFirst()">Select First Element</button>
+
+    <hr>
+
+    <h2>Student Details</h2>
+
+    <button onclick="displayStudent()">Display Student Details</button>
+
+    <div id="studentDetails"></div>
+
+</div>
+
+<script src="script.js"></script>
 
 </body>
 </html>

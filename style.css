@@ -1,41 +1,61 @@
 
 body {
-    background-color: #e6e6fa;
+    background-color: #fce4ec;
     font-family: Arial, sans-serif;
     text-align: center;
-    padding: 50px;
-    transition: 0.5s;
+    padding: 30px;
 }
 
 .container {
     background-color: white;
-    padding: 40px;
-    border-radius: 20px;
-    max-width: 700px;
+    max-width: 750px;
     margin: auto;
+    padding: 30px;
+    border-radius: 15px;
     box-shadow: 0 5px 20px rgba(0,0,0,0.15);
 }
 
 h1 {
-    color: #7b2cbf;
+    color: purple;
+}
+
+h2 {
+    color: #d63384;
 }
 
 p {
     font-size: 18px;
-    color: #444;
-    line-height: 1.8;
 }
 
 button {
-    background-color: #7b2cbf;
+    background-color: #d63384;
     color: white;
-    padding: 12px 20px;
-    margin: 10px;
+    padding: 12px 18px;
     border: none;
-    border-radius: 8px;
+    border-radius: 7px;
+    margin: 8px;
     cursor: pointer;
 }
 
 button:hover {
-    background-color: #5a189a;
+    background-color: purple;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+li {
+    text-align: left;
+    color: purple;
+    padding: 8px;
+}
+
+#studentDetails {
+    background-color: #fce4ec;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 10px;
 }
